@@ -36,4 +36,4 @@ The server does not need reseeding, as it uses positive ID values, while the cli
 
 ## Credits
 
-This code is made available by kind permission of my client, [Logican](http://www.logican.co.uk/). It is provided for informational purposes only, and may not be used without their explicit consent. The hybrid approach was suggested by [Joseph Babad](http://blog.solutionist-ltd.com/).
+This code is made available by kind permission of my client, [Logican](http://www.logican.co.uk/). It is provided for informational purposes only, and may not be used without their explicit consent. The hybrid approach was suggested by [Joseph Babad](http://www.solutionist-ltd.com/).
